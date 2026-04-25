@@ -1,11 +1,12 @@
 import type { Page } from '../App';
+import type { ReactNode } from 'react';
 import Sidebar from './Sidebar';
 import Header from './Header';
 
 interface LayoutProps {
   page: Page;
   onNavigate: (page: Page) => void;
-  children: React.ReactNode;
+  children: ReactNode;
 }
 
 export default function Layout({ page, onNavigate, children }: LayoutProps) {
