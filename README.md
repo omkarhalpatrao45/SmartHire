@@ -19,7 +19,7 @@
 - [Usage Guide](#usage-guide)
 - [Environment Variables](#environment-variables)
 - [Roadmap](#roadmap)
-- [Team](#team)
+
 
 ---
 
