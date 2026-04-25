@@ -289,12 +289,6 @@ Currently, the application runs with sensible defaults. For production deploymen
 
 ---
 
-## Team
-
-
-
----
-
 ## License
 
 This project is developed for academic/educational purposes. 
